@@ -30,8 +30,8 @@ I’m a **Data Scientist who thinks like a PM**. I love turning data into decisi
 Case studies written from a product perspective: how I use data, user understanding, and iteration to build and improve products.
 
 - **[Peeko](https://github.com/chia-chang/product-case-studies/blob/main/peeko-product.md)** – 0 to 1 AI web app that helps people who can't code find GitHub projects to build from; Honorable Mention at an AI bootcamp showcase ([live demo](https://peeko-portfolio.vercel.app))
-- **[InfosecDecompress podcast](https://github.com/chia-chang/pm-portfolio/blob/main/InfosecDecompress-Podcast-product.md)** – content as a product, 0 to 1 education product in Mandarin
-- **[COVID Analytics Automation](https://github.com/chia-chang/pm-portfolio/blob/main/covid-automation-product.md)** (automation perspective of the project below) – data product for internal stakeholders, research partners, and public dashboards
+- **[InfosecDecompress podcast](https://github.com/chia-chang/product-case-studies/blob/main/InfosecDecompress-Podcast-product.md)** – content as a product, 0 to 1 education product in Mandarin
+- **[COVID Analytics Automation](https://github.com/chia-chang/product-case-studies/blob/main/covid-automation-product.md)** (automation perspective of the project below) – data product for internal stakeholders, research partners, and public dashboards
 - **[Scratch Jr course](https://github.com/chia-chang/product-case-studies/blob/main/scratchjr-course-product.md)** (in progress) – Mandarin programming course for kids, from classroom format to online curriculum
 
 👉 [All product case studies](https://github.com/chia-chang/product-case-studies)
