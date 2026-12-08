@@ -32,7 +32,7 @@ Made in the USA, assembled in Taiwan. Fluent in English, Mandarin and SQL.
 - **Languages:** Python, SQL
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 - **Tools:** Jupyter, Looker Studio, Tableau, Datawrapper, Excel
-- **Databases:** MySQL, BigQuery, Snowflake, MongoDB, Neo4j, MS Access
+- **Databases:** MySQL, AWS Athena, Snowflake, MongoDB, Neo4j
 - **Other:** ETL, A/B Testing, Data Modeling
 - **Product & Collaboration:** Notion (content / project pipelines), Kanban / sprint planning
 
