@@ -22,9 +22,9 @@ Made in the USA, assembled in Taiwan. Fluent in English, Mandarin and SQL.
 
 ### Featured work
 
-- **[COVID Analytics Automation](https://chia-chang.github.io/#/covid)** · Python pipeline across 5 data sources that cut each report from 3–4 hours to 15 minutes.
-- **[No Traffic Alert](https://chia-chang.github.io/#/nta)** · Redesigned a Tableau alert with under 200 views in two years, now ranked by money at risk.
-- **[Peeko](https://chia-chang.github.io/#/peeko)** · Bilingual tool that helps non-coders find GitHub projects, launched in 2 weeks on a $0 budget.
+- **[COVID Analytics Automation](https://chia-chang.github.io/#/covid)**: Python pipeline across 5 data sources that cut each report from 3–4 hours to 15 minutes.
+- **[No Traffic Alert](https://chia-chang.github.io/#/nta)**: Redesigned a Tableau alert with under 200 views in two years, now ranked by money at risk.
+- **[Peeko](https://chia-chang.github.io/#/peeko)**: Bilingual tool that helps non-coders find GitHub projects, launched in 2 weeks on a $0 budget.
 
 [All projects →](https://chia-chang.github.io/#work)
 
